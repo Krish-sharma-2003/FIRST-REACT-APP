@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Krish-sharma-2003/my-first-app/static/css/main.de68fdd4.css",
+    "main.js": "/Krish-sharma-2003/my-first-app/static/js/main.8bd19351.js",
+    "static/js/453.731503b4.chunk.js": "/Krish-sharma-2003/my-first-app/static/js/453.731503b4.chunk.js",
+    "static/media/logo1.webp": "/Krish-sharma-2003/my-first-app/static/media/logo1.80a304c19298ecb6cc0d.webp",
+    "index.html": "/Krish-sharma-2003/my-first-app/index.html",
+    "main.de68fdd4.css.map": "/Krish-sharma-2003/my-first-app/static/css/main.de68fdd4.css.map",
+    "main.8bd19351.js.map": "/Krish-sharma-2003/my-first-app/static/js/main.8bd19351.js.map",
+    "453.731503b4.chunk.js.map": "/Krish-sharma-2003/my-first-app/static/js/453.731503b4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.de68fdd4.css",
+    "static/js/main.8bd19351.js"
+  ]
+}
